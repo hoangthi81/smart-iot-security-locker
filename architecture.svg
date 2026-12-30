@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="315" viewBox="0 0 840 315" role="img" aria-labelledby="title desc">
+<title id="title">Smart locker system architecture</title><desc id="desc">Four layers: device, messaging, application and cloud visualization. MQTT provides bidirectional messages to the Python service, which separately forwards telemetry to ThingsBoard over HTTPS.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#4c7385"/></marker></defs>
+<rect width="840" height="315" rx="12" fill="#f7fafc" stroke="#dbe5eb"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#183544" text-anchor="middle">
+<text x="420" y="28" font-size="17" font-weight="bold">Device-to-cloud architecture</text>
+<g stroke="#ccdce1" fill="#fff">
+<rect x="18" y="49" width="184" height="206" rx="9"/><rect x="222" y="49" width="184" height="206" rx="9"/><rect x="426" y="49" width="184" height="206" rx="9"/><rect x="630" y="49" width="192" height="206" rx="9"/>
+</g>
+<g fill="#d9ecec"><rect x="28" y="61" width="164" height="31" rx="5"/><rect x="232" y="61" width="164" height="31" rx="5"/><rect x="436" y="61" width="164" height="31" rx="5"/><rect x="640" y="61" width="172" height="31" rx="5"/></g>
+<g font-size="14" font-weight="bold"><text x="110" y="81">1 · Embedded</text><text x="314" y="81">2 · Communication</text><text x="518" y="81">3 · Application</text><text x="726" y="81">4 · Cloud</text></g>
+<g font-size="12">
+<text x="110" y="116" font-size="15" font-weight="bold">ESP8266</text><text x="110" y="141">RFID + door sensor</text><text x="110" y="161">Local decision logic</text><text x="110" y="181">Servo + buzzer</text><text x="110" y="218" fill="#376774">On-device control</text>
+<text x="314" y="116" font-size="15" font-weight="bold">MQTT broker</text><text x="314" y="141">Device status</text><text x="314" y="161">Events</text><text x="314" y="181">Commands</text><text x="314" y="218" fill="#376774">Wi-Fi · pub/sub</text>
+<text x="518" y="116" font-size="15" font-weight="bold">Python service</text><text x="518" y="141">Telegram interaction</text><text x="518" y="161">Webcam capture</text><text x="518" y="181">Telemetry bridge</text><text x="518" y="218" fill="#376774">Remote supervision</text>
+<text x="726" y="116" font-size="15" font-weight="bold">ThingsBoard</text><text x="726" y="141">HTTPS ingestion</text><text x="726" y="161">Time-series records</text><text x="726" y="181">Event history</text><text x="726" y="218" fill="#376774">Dashboard</text>
+</g>
+<g stroke="#4c7385" stroke-width="2.2" marker-end="url(#a)" fill="none"><path d="M196 140 H228" marker-start="url(#a)"/><path d="M400 140 H432" marker-start="url(#a)"/><path d="M604 180 H636" stroke-dasharray="5 3"/></g>
+<text x="420" y="283" font-size="11.5" fill="#4c7385">Solid: bidirectional messaging · Dashed: revised application telemetry bridge (HTTPS)</text>
+</g></svg>
