@@ -26,7 +26,7 @@ The revised application also includes a bridge that forwards device status and e
 
 As a member of the project team, I contributed to the course project and the final technical documentation, including review of consistency across the report, presentation and source material.
 
-The team evaluated valid and invalid RFID access, automatic locking after door closure, unexpected door-opening events, remote status and control, image capture and ThingsBoard visualization. These were prototype-level functional scenarios, not production-scale reliability or security evaluations. A remote reset command was transmitted, but a completed device reboot was not independently verified. Cloud visualization was confirmed using uploaded data; the revised bridge implements automatic forwarding, while the historical demonstration evidence does not establish an independent end-to-end measurement of that path.
+The team evaluated valid and invalid RFID access, automatic locking after door closure, unexpected door-opening events, remote status and control, image capture and ThingsBoard visualization. These were prototype-level functional scenarios, not production-scale reliability or security evaluations. A remote reset command was transmitted, but a completed device reboot was not independently verified. Cloud visualization was confirmed using uploaded data; the revised bridge implements automatic forwarding, while the historical demonstration evidence does not establish an independent end-to-end measurement of that path. The stand-alone cloud bridge also passed seven offline unit tests using simulated HTTP responses and temporary local queues; this does not verify live hardware or cloud integration.
 
 ## Technology
 
